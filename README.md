@@ -130,3 +130,29 @@ src/
 - **React Query + Zustand**로 서버/클라이언트 상태 통합 관리
 - **ECharts/Nivo** 기반의 시각화 구현으로 직관적인 사용자 경험 제공
 - **MSW Mock 서버**로 백엔드 의존도를 줄인 개발 환경 구성
+
+---
+
+## 11. 시연자료
+
+- 홈
+<img width="2038" height="1091" alt="image" src="https://github.com/user-attachments/assets/fbcc1d19-ea08-417a-9eed-f091c3624837" />
+
+- 정책
+<img width="2048" height="1099" alt="image" src="https://github.com/user-attachments/assets/852d90a0-aaa1-44c5-bdb2-0d6bb1ebd3bb" />
+
+- 예적금
+<img width="2046" height="1101" alt="image" src="https://github.com/user-attachments/assets/63b01dab-83c6-4731-a304-1ac543222868" />
+
+- 모의투자
+<img width="2046" height="1098" alt="image" src="https://github.com/user-attachments/assets/096c2cbc-ab8c-415b-ab49-96b8a6d2604c" />
+
+
+- Ai 포트폴리오
+<img width="2047" height="1098" alt="image" src="https://github.com/user-attachments/assets/fa9ba532-b63f-432c-b4f6-df17875a997c" />
+
+
+- 챗봇
+<img width="425" height="623" alt="image" src="https://github.com/user-attachments/assets/bd2afe99-fbd5-4765-aba2-76ef47ed429a" />
+<img width="412" height="614" alt="image" src="https://github.com/user-attachments/assets/b72f0aec-0a5f-4594-bde9-53108bc8f980" />
+<img width="422" height="621" alt="image" src="https://github.com/user-attachments/assets/a01c1f07-8722-4aaa-a355-2efbd4d8dbf9" />
